@@ -21,6 +21,7 @@ $status = isset($_GET["status"]) ? $_GET["status"] : "";
 </head>
 <body>
     <h1>Pendaftaran Anggota Perpustakaan Kampus</h1>
+    <a href="data_anggota.php">Lihat Data Anggota</a>
 
     <?php if ($status === "sukses") { ?>
         <p class="sukses">Data anggota berhasil disimpan.</p>

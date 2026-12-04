@@ -1,6 +1,7 @@
 <?php
 // Gendhis Yuwita Sari - 250202014 - TI 2A
 $status = isset($_GET["status"]) ? $_GET["status"] : "";
+require_once "auth.php";
 ?>
 <!DOCTYPE html>
 <html lang="id">
